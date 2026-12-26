@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+book/_build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Model weights — не храним в git
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Local data и артефакты
+*.csv
+*.xlsx
+*.parquet
+*.log
+!logs/*.csv
+!logs/*.json
+!logs/*.md
+
+# OS
+.DS_Store
+Thumbs.db
