@@ -37,29 +37,32 @@
 
 ## 🗂️ Структура репозитория
 
+## 🗂️ Структура репозитория
+
+```
 multitask-review-analyzer/
-├── book/ # ноутбуки — этапы проекта (Jupyter Book)
-│ ├── 00_intro.ipynb # постановка задачи и обоснование выбора
-│ ├── 01_eda.ipynb # разведка данных
-│ ├── 02_baseline.ipynb # zero-shot инференс
-│ ├── 03_finetuning.ipynb # дообучение тональности
-│ ├── 04_multitask_pipeline.ipynb # сборка analyze_review()
-│ ├── 05_analysis_demo.ipynb # визуализация + Gradio
-│ ├── _static/
-│ └── figures/
-├── src/ # переиспользуемый код
-│ ├── models/loader.py # загрузка моделей
-│ ├── pipeline/analyze.py # analyze_review()
-│ └── utils/data.py # подготовка данных
-├── logs/ # результаты инференса и метрики
-├── _config.yml # конфигурация Jupyter Book
-├── _toc.yml # оглавление
+├── book/                          # ноутбуки — этапы проекта (Jupyter Book)
+│   ├── 00_intro.ipynb             # постановка задачи и обоснование выбора
+│   ├── 01_eda.ipynb               # разведка данных
+│   ├── 02_baseline.ipynb          # zero-shot инференс
+│   ├── 03_finetuning.ipynb        # дообучение тональности
+│   ├── 04_multitask_pipeline.ipynb # сборка analyze_review()
+│   ├── 05_analysis_demo.ipynb     # визуализация + Gradio
+│   ├── _static/
+│   └── figures/
+├── src/                           # переиспользуемый код
+│   ├── models/loader.py           # загрузка моделей
+│   ├── pipeline/analyze.py        # analyze_review()
+│   └── utils/data.py              # подготовка данных
+├── logs/                          # результаты инференса и метрики
+├── _config.yml                    # конфигурация Jupyter Book
+├── _toc.yml                       # оглавление
 ├── requirements.txt
 ├── .gitignore
 ├── LICENSE
-├── PROJECT_STATUS.md # прогресс и результаты этапов
+├── PROJECT_STATUS.md              # прогресс и результаты этапов
 └── README.md
-
+```
 ---
 
 ## 📊 Результаты по этапам
