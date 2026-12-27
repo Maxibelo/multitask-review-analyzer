@@ -12,7 +12,7 @@
 
 ## 📚 Ссылки
 
-- 📓 **Интерактивная документация (Jupyter Book):** `https://[ваш-логин].github.io/multitask-review-analyzer/`
+- 📓 **Интерактивная документация (Jupyter Book):** `https://Maxibelo.github.io/multitask-review-analyzer/`
 - 🚀 **Colab-демо:** *(будет добавлено на этапе 5)*
 - 💻 **GitHub:** `https://github.com/Maxibelo/multitask-review-analyzer`
 
