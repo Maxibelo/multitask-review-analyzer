@@ -1,0 +1,21 @@
+title: "Многозадачный анализ отзывов"
+author: "Maxibelo"
+copyright: "2026"
+logo: ""
+
+# Отключаем автопересборку ноутбуков — используем сохранённые outputs
+execute:
+  execute_notebooks: "off"
+
+# HTML-настройки
+html:
+  use_repository_button: true
+  use_issues_button: true
+  use_edit_page_button: true
+  home_page_in_navbar: true
+
+# Ссылка на репозиторий (кнопка вверху справа)
+repository:
+  url: https://github.com/Maxibelo/multitask-review-analyzer
+  branch: main
+  path_to_book: book

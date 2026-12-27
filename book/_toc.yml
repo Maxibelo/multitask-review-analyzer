@@ -1,0 +1,8 @@
+format: jb-book
+root: 00_intro
+chapters:
+  - file: 01_eda
+  - file: 02_baseline
+  - file: 03_finetuning
+  - file: 04_multitask_pipeline
+  - file: 05_analysis_demo
