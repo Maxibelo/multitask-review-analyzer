@@ -19,6 +19,13 @@ jobs:
           pip install -r requirements.txt
       - name: Build book
         run: jupyter-book build book/
+      - name: Verify build output
+        run: |
+          if [ ! -d "book/_build/html" ] || [ ! -f "book/_build/html/index.html" ]; then
+            echo "❌ Build did not produce book/_build/html/index.html"
+            exit 1
+          fi
+          echo "✅ Build output verified"
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:
