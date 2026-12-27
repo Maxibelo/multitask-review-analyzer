@@ -16,7 +16,7 @@
 
 - 📓 **Интерактивная документация (Jupyter Book):** [maxibelo.github.io/multitask-review-analyzer](https://maxibelo.github.io/multitask-review-analyzer/)
 - 💻 **GitHub:** [github.com/Maxibelo/multitask-review-analyzer](https://github.com/Maxibelo/multitask-review-analyzer)
-- 🚀 **Colab-демо:** *(будет добавлено позже)*
+- 🚀 **Colab-демо:** [открыть в Colab](https://colab.research.google.com/github/Maxibelo/multitask-review-analyzer/blob/main/colab_demo.ipynb)
 
 ---
 
